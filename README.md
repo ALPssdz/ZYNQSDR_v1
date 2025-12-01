@@ -7,3 +7,6 @@
 
 ### 图二
 <img width="1486" height="944" alt="3D" src="https://github.com/user-attachments/assets/cbe83244-9b89-45af-bb2a-f1792a01e113" />
+
+### 图三
+<img width="1484" height="943" alt="3D2" src="https://github.com/user-attachments/assets/6baa63e7-3462-4c16-a8b7-7c7aa1007579" />
