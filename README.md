@@ -1,0 +1,2 @@
+# ZYNQSDR_v1
+基于ZYNQ7020和AD9361的SDR系统，板载4Gbit的DDR3、256Mbit的Flash芯片以及一个TF卡槽，通信接口配有千兆以太网接口、UART接口，射频端口配有2TX、2RX。
